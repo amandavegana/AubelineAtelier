@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aubeline Atelier</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@400;600&display=swap" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/a2e4c2d23f.js" crossorigin="anonymous"></script>
+  </head>
+
+<script>
+  const mensagens = [
+    "Obrigada por fazer parte da nossa história!",
+    "Cada peça carrega amor e dedicação 💕",
+    "Feito com carinho, especialmente para você!",
+    "O artesanato transforma fios em emoção."
+  ];
+
+  function mostrarMensagem() {
+    const caixa = document.getElementById("mensagens");
+    const index = Math.floor(Math.random() * mensagens.length);
+    caixa.innerText = mensagens[index];
+    caixa.style.display = "block";
+  }
+</script>
+
+  <body>
+    <header>
+      <img src="Flor.png" alt="Logo Aubeline" class="logo" />
+    </header>
+
+    <main>
+      <section class="apresentacao">
+  <div class="lado-esquerdo">
+    <h1>Aubeline Atelier</h1>
+    <p class="subtitulo">Crochet: a arte de tecer emoções</p>
+
+    <div class="buttons">
+      <button onclick="mostrarMensagem()">Mensagens, clique aqui</button>
+      <div id="mensagens" class="mensagem-caixa" style="display: none; margin-top: 15px;"></div>
+    </div>
+  </div>
+
+    <section class="sobre-ampliado">
+  <div class="coluna-esquerda">
+    <img src="criadora.png" alt="Foto da Criadora" class="foto-criadora" />
+    <h2>Criadora</h2>
+    <p>
+      Olá! Eu sou a Cibelle, criadora do Aubeline Atelier. Desde pequena sou apaixonada por crochê, e cada peça representa carinho, tempo e intenção. Meu objetivo é entregar amor em forma de arte.
+    </p>
+  </div>
+
+  <div class="coluna-centro">
+    <h2>Ateliê</h2>
+    <p>
+      Nosso ateliê é um refúgio criativo, onde cada ponto é pensado para trazer beleza, aconchego e originalidade. Trabalhamos com criações autorais e também desenvolvemos peças sob medida, respeitando o ritmo artesanal e o desejo de quem nos escolhe.
+      Aubeline é feito por mãos que amam o que fazem — e para pessoas que valorizam o feito à mão, o feito com alma.
+      Seja bem-vinda(o) ao nosso universo!   
+    </p>
+  </div>
+
+  <div class="coluna-direita">
+    <h2>Peças</h2>
+    <ul>
+      <li>Peças feitas à mão com linha 100% algodão</li>
+      <li>Produção sob encomenda e personalizada</li>
+      <li>Tamanhos variados e ajustáveis</li>
+      <li>Ideal para presentes, decoração e uso pessoal</li>
+    </ul>
+  </div>
+</section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Entre em contato pelo Instagram</p>
+      <a href="https://instagram.com/aubelineatelier" class="insta-btn">Siga no Instagram</a>
+    </section>
+
+    <footer>
+      <p>© 2025 Aubeline Atelier. Feito com amor por Amanda.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
